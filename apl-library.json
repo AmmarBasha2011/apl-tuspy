@@ -1,0 +1,20 @@
+{
+  "name": "tuspy",
+  "package": "tuspy",
+  "version": "1.0.0",
+  "title": "مكتبة tuspy — مكتبة tusclient للغة APL للغة APL",
+  "description": "مكتبة tusclient للغة APL. كلمات عربية للغة APL تلف حزمة tusclient.",
+  "entry": "tuspy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tuspy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tuspy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tuspy"
+}
